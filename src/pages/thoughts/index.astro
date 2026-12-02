@@ -9,7 +9,7 @@ import { earned, principles } from '../../data/site';
 const posts = (await getCollection('thoughts')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title="Thoughts">
+<Base title="Philosophy">
   <PageHero page="thoughts" />
   <section class="section">
     <div class="container grid grid-3">
