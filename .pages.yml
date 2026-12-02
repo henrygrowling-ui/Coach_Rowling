@@ -146,6 +146,27 @@ content:
           - { name: title, label: Title, type: string }
           - { name: text, label: Description, type: text }
 
+  - name: redclay
+    label: RedClay Way page (business offerings)
+    type: file
+    path: src/data/redclay.json
+    format: json
+    fields:
+      - { name: offerTitle, label: Section title, type: string }
+      - { name: offerIntro, label: Intro line under the title, type: text }
+      - name: offerings
+        label: What we offer (one card each)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+        fields:
+          - { name: title, label: Service name, type: string }
+          - { name: text, label: Short description, type: text }
+      - { name: ctaText, label: Line before the contact button, type: string }
+      - { name: ctaLabel, label: "Contact button text (leave blank to hide the button)", type: string }
+
   - name: photos
     label: Photos (Media gallery)
     type: file

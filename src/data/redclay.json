@@ -1,0 +1,20 @@
+{
+  "offerTitle": "What We Offer",
+  "offerIntro": "Placeholder: one or two lines on who RedClay Way works with.",
+  "offerings": [
+    {
+      "title": "Coaching",
+      "text": "Placeholder: who it is for and what a session looks like."
+    },
+    {
+      "title": "Evaluation",
+      "text": "Placeholder: what gets evaluated and what the athlete or family gets back."
+    },
+    {
+      "title": "Mentorship",
+      "text": "Placeholder: who it is for and how it works over time."
+    }
+  ],
+  "ctaText": "Interested? Get in touch.",
+  "ctaLabel": "Contact us"
+}
