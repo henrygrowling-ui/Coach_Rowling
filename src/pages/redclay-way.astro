@@ -1,16 +1,36 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
+import redclay from '../data/redclay.json';
+import { u } from '../lib/url';
+
+// RedClay Way is the business side. Text lives in redclay.json (Pages CMS: "RedClay Way page").
+const { offerTitle, offerIntro, offerings = [], ctaText, ctaLabel } = redclay;
 ---
 <Base title="RedClay Way">
   <PageHero page="redclayWay" />
 
-  <section class="section">
-    <div class="container prose">
-      <p class="note">Placeholder content. Tell Claude what the RedClay Way means and this page will be written around it.</p>
-      <h2>What It Means</h2>
-      <p>Explain the name and the idea behind it here.</p>
+  <section class="section" id="offer">
+    <div class="container">
+      <h2>{offerTitle}</h2>
+      {offerIntro && <p class="offer-intro">{offerIntro}</p>}
+      <div class="grid grid-3" style="margin-top: 24px">
+        {offerings.map((o) => (
+          <div class="card offer"><h3>{o.title}</h3><p>{o.text}</p></div>
+        ))}
+      </div>
+      {ctaLabel && (
+        <p class="offer-cta">
+          {ctaText && <span>{ctaText}</span>}
+          <a class="btn" href={u('/contact/')}>{ctaLabel}</a>
+        </p>
+      )}
     </div>
   </section>
-
 </Base>
+
+<style>
+  .offer-intro { max-width: 640px; font-size: 1.15rem; color: var(--ink-soft); }
+  .offer { border-top: 4px solid var(--clay); }
+  .offer-cta { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 1.1rem; }
+</style>
