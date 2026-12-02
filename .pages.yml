@@ -113,8 +113,8 @@ content:
         fields:
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: text }
-      - name: hard
-        label: HARD values (RedClay Way page)
+      - name: earned
+        label: EARNED values (RedClay Way page)
         type: object
         list:
           collapsible:
@@ -123,6 +123,7 @@ content:
         fields:
           - { name: letter, label: Letter, type: string }
           - { name: word, label: Word, type: string }
+          - { name: meaning, label: What it means, type: string }
       - name: stats
         label: Career numbers (big red band)
         type: object

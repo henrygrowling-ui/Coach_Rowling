@@ -2,7 +2,7 @@
   "name": "Coach Rowling",
   "fullName": "Henry Rowling",
   "tagline": "Father · Teacher · Coach",
-  "philosophy": "Success cannot be measured by wins alone. Our job is to be the bridge from adolescence to adulthood, forging HARD student athletes on and off the field.",
+  "philosophy": "Success cannot be measured by wins alone. Our job is to be the bridge from adolescence to adulthood. In our program, everything is EARNED, on and off the field.",
   "email": "henryg.rowling@gmail.com",
   "shortBio": "Born and raised in East Cobb, Coach Rowling played football and baseball at Walton High School and went on to play baseball at the University of Georgia. Since 2018 he has built and run the strength and conditioning program at Cambridge High School, coached special teams, served as defensive coordinator since 2023, and coached baseball.",
   "bio": [
@@ -63,22 +63,36 @@
       "text": "It's a game. The field, the weight room and the film room should add up to an experience players look back on fondly."
     }
   ],
-  "hard": [
+  "earned": [
     {
-      "letter": "H",
-      "word": "Heart"
+      "letter": "E",
+      "word": "Effort",
+      "meaning": "Full speed on every rep, right now."
     },
     {
       "letter": "A",
-      "word": "Adaptable"
+      "word": "Accountability",
+      "meaning": "Do your job for your teammates: your assignment, on time, your grades."
     },
     {
       "letter": "R",
-      "word": "Resilient"
+      "word": "Relentless",
+      "meaning": "Finish: through the whistle, the fourth quarter, the season."
+    },
+    {
+      "letter": "N",
+      "word": "No Excuses",
+      "meaning": "Own the result. No blaming refs, injuries, coaches or luck."
+    },
+    {
+      "letter": "E",
+      "word": "Excellence",
+      "meaning": "Do it right: technique, details, the little things."
     },
     {
       "letter": "D",
-      "word": "Dedicated"
+      "word": "Dedicated",
+      "meaning": "365 days: the offseason, the summer, the classroom."
     }
   ],
   "stats": [
