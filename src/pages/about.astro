@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import { u } from '../lib/url';
-import { site, stats, timeline, bio, quickFacts } from '../data/site';
+import { site, stats, timeline, bio, quickFacts, earned } from '../data/site';
 import { photos } from '../data/photos';
 import headers from '../data/headers.json';
 
@@ -28,7 +28,18 @@ const family = photos.filter((p) => p.sport === 'Family' && p.file !== headerFil
     </div>
   </section>
 
-  <section class="section section--sand">
+  <section class="section section--sand" id="earned">
+    <div class="container">
+      <p class="eyebrow">Program mantra</p>
+      <h2>Everything Is EARNED</h2>
+      <p class="earned-intro">Everything in our program is earned: gear, reps, playing time, a spot on the travel roster, captaincy, wins, and losses too. Nothing is given because of grade, last name or last year.</p>
+      <div class="earned">
+        {earned.map((e) => <div><span>{e.letter}</span>{e.word}{e.meaning && <small>{e.meaning}</small>}</div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
     <div class="container">
       <div class="family-intro">
         <p class="eyebrow">Off the field</p>
@@ -76,6 +87,12 @@ const family = photos.filter((p) => p.sport === 'Family' && p.file !== headerFil
   .facts dd { margin: 0; color: var(--ink-soft); }
   @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 2px; } .facts dd { margin-bottom: 10px; } }
   .headshot { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: var(--radius); }
+  .earned-intro { max-width: 720px; }
+  .earned { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+  @media (max-width: 640px) { .earned { grid-template-columns: repeat(2, 1fr); } }
+  .earned div { background: var(--ink); color: var(--cream); border-radius: var(--radius); padding: 16px; font-family: var(--font-head); text-transform: uppercase; letter-spacing: 0.06em; }
+  .earned span { display: block; font-size: 2.6rem; line-height: 1; color: var(--clay); }
+  .earned small { display: block; margin-top: 8px; font-family: var(--font-body); text-transform: none; letter-spacing: 0; font-size: 0.9rem; line-height: 1.4; opacity: 0.85; }
   .family-intro { max-width: 640px; margin-bottom: 32px; }
   .family-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   @media (max-width: 820px) { .family-grid { grid-template-columns: repeat(2, 1fr); } }
