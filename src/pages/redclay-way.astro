@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
-import { principles } from '../data/site';
 ---
 <Base title="RedClay Way">
   <PageHero page="redclayWay" />
@@ -14,14 +13,4 @@ import { principles } from '../data/site';
     </div>
   </section>
 
-  <section class="section section--sand">
-    <div class="container">
-      <h2>The Standards</h2>
-      <div class="grid grid-3" style="margin-top: 24px">
-        {principles.map((p) => (
-          <div class="card"><h3>{p.title}</h3><p>{p.text}</p></div>
-        ))}
-      </div>
-    </div>
-  </section>
 </Base>

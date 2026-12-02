@@ -104,7 +104,7 @@ content:
           - { name: label, label: Label, type: string }
           - { name: value, label: Value, type: string }
       - name: principles
-        label: Core principles (homepage)
+        label: Core principles (homepage + Thoughts page)
         type: object
         list:
           collapsible:
@@ -114,7 +114,7 @@ content:
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: text }
       - name: earned
-        label: EARNED values (About page)
+        label: EARNED values (Thoughts page)
         type: object
         list:
           collapsible:
