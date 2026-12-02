@@ -4,11 +4,12 @@ import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
 import PostCard from '../../components/PostCard.astro';
 import { getCollection } from 'astro:content';
+import { earned, principles } from '../../data/site';
 
 const posts = (await getCollection('thoughts')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title="Thoughts">
+<Base title="Philosophy">
   <PageHero page="thoughts" />
   <section class="section">
     <div class="container grid grid-3">
@@ -17,4 +18,35 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'n
       ))}
     </div>
   </section>
+
+  <section class="section section--sand" id="earned">
+    <div class="container">
+      <p class="eyebrow">Program mantra</p>
+      <h2>Everything Is EARNED</h2>
+      <p class="earned-intro">Everything in our program is earned: gear, reps, playing time, a spot on the travel roster, captaincy, wins, and losses too. Nothing is given because of grade, last name or last year.</p>
+      <div class="earned">
+        {earned.map((e) => <div><span>{e.letter}</span>{e.word}{e.meaning && <small>{e.meaning}</small>}</div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="standards">
+    <div class="container">
+      <h2>The Standards</h2>
+      <div class="grid grid-3" style="margin-top: 24px">
+        {principles.map((p) => (
+          <div class="card"><h3>{p.title}</h3><p>{p.text}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
 </Base>
+
+<style>
+  .earned-intro { max-width: 720px; }
+  .earned { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+  @media (max-width: 640px) { .earned { grid-template-columns: repeat(2, 1fr); } }
+  .earned div { background: var(--ink); color: var(--cream); border-radius: var(--radius); padding: 16px; font-family: var(--font-head); text-transform: uppercase; letter-spacing: 0.06em; }
+  .earned span { display: block; font-size: 2.6rem; line-height: 1; color: var(--clay); }
+  .earned small { display: block; margin-top: 8px; font-family: var(--font-body); text-transform: none; letter-spacing: 0; font-size: 0.9rem; line-height: 1.4; opacity: 0.85; }
+</style>

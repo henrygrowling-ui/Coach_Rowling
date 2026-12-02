@@ -18,4 +18,4 @@ export const nav = navData
   .sort((a, b) => a.pos - b.pos)
   .map(({ label, href }) => ({ label, href }));
 
-export const { shortBio, bio, quickFacts, principles, hard, stats, timeline } = data;
+export const { shortBio, bio, quickFacts, principles, earned, stats, timeline } = data;

@@ -8,7 +8,7 @@ media:
 
 content:
   - name: thoughts
-    label: Thoughts (blog posts)
+    label: Philosophy (blog posts)
     type: collection
     path: src/content/thoughts
     filename: "{primary}.md"
@@ -104,7 +104,7 @@ content:
           - { name: label, label: Label, type: string }
           - { name: value, label: Value, type: string }
       - name: principles
-        label: Core principles (homepage)
+        label: Core principles (homepage + Philosophy page)
         type: object
         list:
           collapsible:
@@ -113,8 +113,8 @@ content:
         fields:
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: text }
-      - name: hard
-        label: HARD values (RedClay Way page)
+      - name: earned
+        label: EARNED values (Philosophy page)
         type: object
         list:
           collapsible:
@@ -123,6 +123,7 @@ content:
         fields:
           - { name: letter, label: Letter, type: string }
           - { name: word, label: Word, type: string }
+          - { name: meaning, label: What it means, type: string }
       - name: stats
         label: Career numbers (big red band)
         type: object
@@ -239,7 +240,7 @@ content:
                 - { name: full, label: "Full width behind the text" }
                 - { name: split, label: "Right half (best for tall photos)" }
       - name: thoughts
-        label: Thoughts page
+        label: Philosophy page
         type: object
         fields:
           - { name: eyebrow, label: Small label above the title, type: string }
@@ -325,7 +326,7 @@ content:
                 - { name: "/about/", label: About }
                 - { name: "/redclay-way/", label: RedClay Way }
                 - { name: "/playbook/", label: Playbook }
-                - { name: "/thoughts/", label: Thoughts }
+                - { name: "/thoughts/", label: Philosophy }
                 - { name: "/media/", label: Media }
                 - { name: "/contact/", label: Contact }
           - { name: show, label: Show in menu, type: boolean, default: true }
